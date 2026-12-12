@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "final-boss-check": {
+      "command": "node",
+      "args": ["./mcp/server.mjs"],
+      "env": {
+        "FBC_BASE_URL": "https://finalbosscheck.com"
+      }
+    }
+  }
+}

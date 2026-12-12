@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Final Boss Check — Launch Security Scanner",
+  "version": "1.0.0",
+  "description": "One-click security scan for live web apps. Check TLS, security headers, exposed files, and leaked secrets on any page.",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "Final Boss Check",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background/service-worker.js"
+  },
+  "permissions": [
+    "tabs",
+    "storage",
+    "contextMenus"
+  ],
+  "host_permissions": [
+    "https://finalbosscheck.com/*"
+  ]
+}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Final Boss Check</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <div class="brand">
+          <img src="../icons/icon-48.png" alt="Final Boss Check" class="logo" width="24" height="24" />
+          <div>
+            <h1>Final Boss Check</h1>
+            <p class="subtitle">Launch security scan for live web apps</p>
+          </div>
+        </div>
+      </header>
+
+      <form id="scan-form" class="scan-form">
+        <label for="url-input" class="sr-only">URL to scan</label>
+        <input
+          id="url-input"
+          type="url"
+          placeholder="https://your-app.vercel.app"
+          autocomplete="off"
+          required
+        />
+        <button id="scan-btn" type="submit">Scan Current Page</button>
+      </form>
+
+      <div id="status" class="status hidden" role="status"></div>
+
+      <section id="result-card" class="result-card hidden">
+        <div class="score-row">
+          <div id="grade-badge" class="grade-badge">-</div>
+          <div class="score-meta">
+            <div id="score-text" class="score-text">Score: --/100</div>
+            <div id="counts-text" class="counts-text"></div>
+          </div>
+        </div>
+
+        <ul id="issues-list" class="issues-list"></ul>
+
+        <a id="unlock-link" class="unlock-btn" href="https://finalbosscheck.com" target="_blank" rel="noopener noreferrer">
+          Unlock Full Report &amp; Fixes ($19) &rarr;
+        </a>
+      </section>
+
+      <section id="history-section" class="history-section hidden">
+        <h2>Recent Scans</h2>
+        <ul id="history-list" class="history-list"></ul>
+      </section>
+
+      <footer class="footer">
+        <a href="https://finalbosscheck.com" target="_blank" rel="noopener noreferrer">finalbosscheck.com</a>
+        <span>&middot;</span>
+        <a href="https://finalbosscheck.com/privacy" target="_blank" rel="noopener noreferrer">Privacy</a>
+      </footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

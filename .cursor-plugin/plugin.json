@@ -1,0 +1,22 @@
+{
+  "name": "final-boss-check",
+  "version": "1.0.0",
+  "description": "Run Final Boss Check security scans on live web apps directly from Cursor and Grok Bot. Inspect TLS, security headers, exposed files, and leaked secrets, then open the full remediation report.",
+  "author": {
+    "name": "S.O TECHNOLOGY LLC",
+    "url": "https://finalbosscheck.com"
+  },
+  "homepage": "https://finalbosscheck.com",
+  "repository": "https://github.com/sdtcz/final-boss-check-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "security",
+    "vibe-coding",
+    "launch-check",
+    "web-security",
+    "headers",
+    "mcp",
+    "final-boss-check"
+  ]
+}

@@ -1,0 +1,17 @@
+---
+description: Remind developers to run Final Boss Check on deployed preview or production URLs before launching a web app.
+alwaysApply: false
+globs:
+  - "next.config.*"
+  - "vercel.json"
+  - "netlify.toml"
+  - "middleware.*"
+---
+
+# Pre-Launch Security Check
+
+When editing deployment headers, middleware, or hosting configuration:
+
+- Verify `Content-Security-Policy`, `Strict-Transport-Security`, `X-Frame-Options` (or `frame-ancestors`), `X-Content-Type-Options`, and `Referrer-Policy` are configured.
+- Ensure `.env` files, source maps, and debug endpoints are not publicly exposed.
+- Run the `final-boss-check` MCP tool (`scan_url`) against the deployed preview or production URL to confirm the live security grade before shipping.

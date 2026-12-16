@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Final Boss Check — Launch Security Scanner",
-  "version": "1.0.0",
-  "description": "One-click security scan for live web apps. Check TLS, security headers, exposed files, and leaked secrets on any page.",
+  "name": "Final Boss Check: Security Scanner for Vibe-Coded Apps",
+  "version": "1.0.1",
+  "description": "Scan your Lovable, Bolt, Cursor or v0 app before launch. Catch leaked API keys, exposed .env files and missing headers.",
   "icons": {
     "16": "icons/icon-16.png",
     "48": "icons/icon-48.png",

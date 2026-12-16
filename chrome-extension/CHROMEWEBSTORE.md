@@ -1,14 +1,14 @@
-# Chrome Web Store Listing — Final Boss Check — Launch Security Scanner
+# Chrome Web Store Listing — Final Boss Check: Security Scanner for Vibe-Coded Apps
 
-> Last Updated: 2026-12-11
+> Last Updated: 2026-12-16
 
 ## Store Listing
 
 **Extension Name** [REQUIRED]
-Final Boss Check — Launch Security Scanner
+Final Boss Check: Security Scanner for Vibe-Coded Apps
 
 **Short Description** [REQUIRED]
-One-click security scan for live web apps. Check TLS, security headers, exposed files, and leaked secrets on any page.
+Scan your Lovable, Bolt, Cursor or v0 app before launch. Catch leaked API keys, exposed .env files and missing headers.
 
 **Detailed Description** [REQUIRED]
 Final Boss Check scans any live web app URL in one click so founders and developers can catch security gaps before launching.
@@ -112,4 +112,5 @@ https://finalbosscheck.com
 
 | Version | Date | Changes | Status |
 |---------|------|---------|--------|
+| 1.0.1 | 2026-12-16 | Store listing title and summary updated with search keywords (vibe-coded apps, Lovable, Bolt, Cursor, v0, leaked API keys, exposed .env files). No functional changes. | Pending upload |
 | 1.0.0 | 2026-12-11 | Initial release: one-click tab scan, custom URL input, grade badge, recent scan history, context menu trigger, and direct full-report link. | Draft |
